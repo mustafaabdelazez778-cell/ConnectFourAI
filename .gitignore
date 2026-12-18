@@ -1,0 +1,30 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit local state
+.streamlit/
+
+# Generated benchmark artefacts (regenerate with python benchmark.py)
+connect4/results/
+results/
+
+# Environments
+.venv/
+venv/
+env/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/

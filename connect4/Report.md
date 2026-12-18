@@ -10,9 +10,9 @@
 **Institution:** Thebes Academy  
 **Academic year:** 2026–2027, First Semester  
 **Project title:** Connect Four AI — Minimax and Alpha-Beta Pruning  
-**Student names:** [Name 1], [Name 2], [Name 3]  
-**Student IDs:** [ID 1], [ID 2], [ID 3]  
-**Submission date:** [DD/MM/2026]  
+**Student names:** Mustafa Abdelazez, **[Name 2]**, **[Name 3]**  
+**Student IDs:** **[ID 1]**, **[ID 2]**, **[ID 3]**  
+**Submission date:** **[DD/MM/2026]**  
 **Tools:** Python 3.12, Streamlit, Matplotlib, pytest
 
 ---

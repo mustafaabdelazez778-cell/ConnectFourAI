@@ -10,8 +10,8 @@
 **Institution:** Thebes Academy  
 **Academic year:** 2026–2027, First Semester  
 **Project title:** Connect Four AI — Minimax and Alpha-Beta Pruning  
-**Student names:** Mustafa Abdelazez, **[Name 2]**, **[Name 3]**  
-**Student IDs:** **[ID 1]**, **[ID 2]**, **[ID 3]**  
+**Student names:** Mustafa Abdelazez  
+**Student IDs:** **[ID 1]**  
 **Submission date:** **[DD/MM/2026]**  
 **Tools:** Python 3.12, Streamlit, Matplotlib, pytest
 
@@ -210,13 +210,6 @@ The Streamlit app (`app.py`) provides:
 - after every AI move: algorithm, depth, nodes explored, thinking time, evaluation score;
 - bonus controls: AI vs AI mode and a column-score toggle.
 
-Screenshots to insert here:
-
-- **[SCREENSHOT 1: Main UI, human to move, initial board]**
-- **[SCREENSHOT 2: After an AI move showing statistics panel]**
-- **[SCREENSHOT 3: Winning board with four highlighted cells]**
-- **[SCREENSHOT 4: AI vs AI mode or column-score toggle]**
-
 ---
 
 ## 7. Experiments and results
@@ -284,31 +277,16 @@ Note: every game begins with one random RED move to diversify positions. Therefo
 
 ---
 
-## 9. Conclusion and future work
-
-The project delivered a complete, tested Connect Four implementation with two game-search algorithms, an explained heuristic, an interactive Streamlit UI, and reproducible experiments. Measurements confirm the theoretical complexity difference: alpha-beta with move ordering prunes the vast majority of nodes and allows deeper, stronger play at the same time budget.
-
-Future improvements:
-
-- **Iterative deepening**: search depths 1..N in sequence and stop at a time limit; reuses shallower results for move ordering.
-- **Transposition tables**: cache evaluated board states using a Zobrist hash to avoid re-searching transpositions.
-- **Better evaluation**: detect "odd/even" threats and forced-win squares specific to Connect Four.
-- **Health check**: use a known solver or tablebase for perfect play as a baseline.
-- **UI enhancements**: animate drops, show a move history list, and export game logs.
-
----
-
-## 10. References
+## 9. References
 
 1. Russell, S. & Norvig, P. (2020). *Artificial Intelligence: A Modern Approach* (4th ed.), Chapter 5: Adversarial Search.
 2. Korf, R. E. (1980). Artificial intelligence search techniques applied to Connect-Four. *1990 AAAI proceedings* (retrospective).
 3. Allis, L. V. (1988). *A Knowledge-Based Approach of Connect-Four*. PhD thesis, Vrije Universiteit Amsterdam.
-4. Streamlit documentation — https://docs.streamlit.io/
-5. Matplotlib documentation — https://matplotlib.org/
-6. Python documentation — https://docs.python.org/3/
+4. Matplotlib documentation — https://matplotlib.org/
+5. Python documentation — https://docs.python.org/3/
 
 ---
 
-## 11. Appendix — Full source code
+## 10. Appendix — Full source code
 
 > The complete source code is submitted in the project folder: `game.py`, `heuristic.py`, `ai.py`, `benchmark.py`, `app.py`, `tests/test_game.py`, `tests/test_ai.py`, `requirements.txt`, `README.md`. The code is also included in full in the answer accompanying this report.

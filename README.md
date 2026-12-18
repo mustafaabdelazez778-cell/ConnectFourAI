@@ -36,7 +36,6 @@ ConnectFourAI/
 ├── connect4/                 <- all source code lives here
 │   ├── README.md             <- developer-level documentation
 │   ├── Report.md             <- written project report
-│   ├── DEMO-CHECKLIST.md
 │   ├── requirements.txt
 │   ├── app.py                <- Streamlit UI
 │   ├── benchmark.py          <- experiments + CLI
@@ -48,7 +47,6 @@ ConnectFourAI/
 │   │   ├── test_ai.py
 │   │   ├── test_game.py
 │   │   └── __init__.py
-│   ├── docs/screenshots/     <- UI screenshot notes
 │   └── results/              <- generated locally, git-ignored
 ```
 
@@ -124,9 +122,7 @@ At depth 3, ordered Alpha-Beta visits 161 nodes versus 399 for Minimax — about
 ## Documentation
 
 - [Written project report](connect4/Report.md)
-- [Demo checklist](connect4/DEMO-CHECKLIST.md)
 - [Developer documentation](connect4/README.md)
-- [Screenshots](connect4/docs/screenshots/)
 - [Sample benchmark output](docs/sample-results/)
 
 Generated files under `connect4/results/` are intentionally ignored by Git; run the benchmark to recreate them.
@@ -134,7 +130,6 @@ Generated files under `connect4/results/` are intentionally ignored by Git; run 
 ## Team
 
 - **Mustafa Abdelazez** — [GitHub profile](https://github.com/mustafaabdelazez778-cell)
-- *Add teammate names and IDs here before submission if this is a group project.*
 
 ## License
 

@@ -11,8 +11,6 @@
 **Academic year:** 2026–2027, First Semester  
 **Project title:** Connect Four AI — Minimax and Alpha-Beta Pruning  
 **Student names:** Mustafa Abdelazez  
-**Student IDs:** **[ID 1]**  
-**Submission date:** **[DD/MM/2026]**  
 **Tools:** Python 3.12, Streamlit, Matplotlib, pytest
 
 ---
